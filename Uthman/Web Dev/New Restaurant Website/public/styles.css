@@ -1,0 +1,184 @@
+body {
+    background-color: rgb(248, 219, 219);
+}
+
+
+
+.firstDiv {
+    position: relative;
+    top: 0;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    background-color: rgb(248, 53, 96);
+    min-height: 400px;
+}
+
+#firstDivImg {
+    height: 15%;
+    width: 15%;
+    margin: 30px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.nav-link {
+    font-size: 1.4rem;
+    margin-left: 7px;
+    margin-right: 7px;
+}
+
+/* .container{
+    padding: 20px;
+}
+
+.card{
+    margin-top: 10px;
+    width: 300px;
+}
+
+.card-img-top{
+    height: 250px;
+} */
+
+
+#popup {
+    position: fixed;
+    background-color: black;
+    color: aliceblue;
+    top: 30%;
+    left: 47%;
+    display: none;
+}
+
+.card {
+    width: 65%;
+    margin: 20px;
+}
+
+#foodImg {
+    height: 170px;
+}
+
+.btn-primary {
+    border: none;
+    padding: 6px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+.cart-img {
+    height: 5%;
+    width: 7%;
+    margin-right: 20px;
+    margin-bottom: 0;
+    border-radius: 5%;
+}
+
+.order-btn {
+    background-color: aqua;
+    border-radius: 10%;
+    margin: 2%;
+    margin-top: 0;
+}
+
+#removeBtn {
+    color: red;
+    background-color: white;
+    border: red;
+    border-radius: 10%;
+    margin: 2%;
+    margin-top: 0;
+}
+
+h3 {
+    text-align: center;
+}
+
+.orderInput {
+    width: 40%;
+    height: 10%;
+    display: block;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.placeOrderBtn {
+    margin-top: 12px;
+    margin-left: 20px;
+    border-radius: 10px;
+    background-color: rgb(175, 95, 108);
+    color: aliceblue;
+}
+
+
+
+
+#footer-div {
+    background-color: rgb(212, 124, 139);
+    margin-top: 20px;
+    padding: 7px;
+}
+
+footer {
+    margin: 40px;
+    justify-self: center;
+    text-align: center;
+    bottom: 0;
+}
+
+
+@media (max-width: 720px) {
+
+    #firstDivImg {
+        height: 45%;
+        width: 45%;
+        margin: 30px;
+    }
+
+    #theCon {
+        margin-left: 12%;
+    }
+
+    .cart-img {
+        height: 20%;
+        width: 23%;
+    }
+
+    #orderDiv {
+        margin: 25% 15%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-left: 15px;
+        padding-right: 26px;
+        border: solid 3px black;
+        border-radius: 20px;
+    }
+
+    .orderInput {
+        width: 100%;
+        height: 5%;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 4px;
+    }
+
+    .placeOrderBtn {
+        margin-top: 12px;
+        margin-left: 20px;
+        border: solid white;
+        border-radius: 10px;
+        padding: 4px 6px;
+    }
+
+}

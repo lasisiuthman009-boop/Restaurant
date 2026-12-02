@@ -1,0 +1,70 @@
+<%- include("partials/header") -%>
+
+
+
+    <% let totalCheckout = 0 %>
+    <% userOrders.forEach(function(i, index){ %>
+    <% let orderPrice = i.foodPrice * i.orderQty %>
+    <% totalCheckout += orderPrice %>
+    <h1><img class="cart-img" src="<%=i.orderImg%>" alt="">
+      <%=i.orderBody%> <p id="priceP" >Price: <%= orderPrice %></p>
+    </h1>
+    <form action="/remove" method="post">
+      <input type="hidden" name="remove" value="<%= index %>">
+      <button id="removeBtn" type="submit">Remove from cart</button>
+    </form>
+
+    
+     
+    <% }) %>
+
+    <% if (userOrders.length == 0){ %>
+         <h2 style="padding: 30% 10%;">Nothing to display here <i class="fa-regular fa-face-sad-tear"></i></h2>
+    <% } else { %>
+          <p id="checkoutP">Check Out: <%= totalCheckout %></p>
+          <a href='/order'><button id='orderBtn'>Order</button></a>
+      <% } %>
+
+
+     
+
+
+      <style>
+        h1 {
+          margin: 2%;
+        }
+
+        #orderBtn {
+          margin: 2%;
+          padding: 10px;
+          background-color: orange;
+          color: white;
+          width: 25%;
+          font-size: 2rem;
+          border-radius: 15px;
+        }
+
+        #priceP{
+          font-size: 1.5rem;
+          font-weight: 700;
+          padding-top: 20px;
+        }
+        #checkoutP{
+          font-size: 2.5rem;
+          margin-left: 2%;
+          font-weight: bold;
+        }
+
+
+        @media (max-width: 720px) {
+          h1{
+            margin: 5%;
+          }
+          #orderBtn {
+           padding: 12px;
+           width: 30%;
+           font-size: 1.5rem;
+           border-radius: 15px;
+         }
+        }
+      </style>
