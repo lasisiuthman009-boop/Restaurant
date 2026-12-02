@@ -2,7 +2,8 @@ require("dotenv").config()
 const express = require("express")
 const bodyParser = require("body-parser")
 const mongoose = require("mongoose")
-const encrypt = require("mongoose-encryption")
+const md5 = require("md5")
+// const encrypt = require("mongoose-encryption")
 
 
 
@@ -22,8 +23,8 @@ const userSchema = new mongoose.Schema({
     password: String
 })
 
-const secret = process.env.SECRET
-userSchema.plugin(encrypt, {secret: secret, encryptedFields: ["password"]})
+// const secret = process.env.SECRET
+// userSchema.plugin(encrypt, {secret: secret, encryptedFields: ["password"]})
 
 const User = mongoose.model("User", userSchema)
 
@@ -42,7 +43,7 @@ app.post("/login", (req, res)=>{
         try{
             const finding = await User.findOne({email: req.body.useremail})
              console.log(finding.password)
-            if (finding.password === req.body.userpassword){
+            if (finding.password === md5(req.body.userpassword)){
                 res.render("secrets")   
             } else{
                res.send("Incorrect username or password")
@@ -66,7 +67,7 @@ app.post("/register", (req, res)=>{
         try{
             const finding = await User.findOne({email: req.body.useremail})
             if (!finding) {
-               await User.insertOne({email: req.body.useremail, password: req.body.userpassword})
+               await User.insertOne({email: req.body.useremail, password: md5(req.body.userpassword)})
                res.render("secrets") 
             } else{
                 res.send("Already registered")
