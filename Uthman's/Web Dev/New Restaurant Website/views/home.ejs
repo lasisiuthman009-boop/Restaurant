@@ -1,0 +1,121 @@
+<%- include("partials/header") -%>
+
+
+
+
+    <div class="firstDiv">
+        <h1>Welcome to our restaurant</h1>
+        <img id="firstDivImg" src="topfood1.png" alt="">
+    </div>
+
+
+
+    <p id="popup">Successfully added to cart</p>
+
+
+
+    <div id="theCon" class="container">
+        <div class="row">
+
+            <div id="cardCol" class="col-lg-6 col-md-6 col-sm-4">
+                <div class="card">
+                    <img id="foodImg" src="card-img1.jfif" alt="">
+                    <div class="card-body">
+                        <h5 id="food">Jollof Rice</h5>
+                        <h6>Price: 2500 per Plate</h6>
+                    </div>
+                    <div class="card-footer">
+                        <form action="/" method="post">
+                            <input id="hiddenImg" value="card-img1.jfif" type="hidden" name="foodImg">
+                            <input id="hiddenTitle" value="Jollof Rice" type="hidden" name="food">
+                            <input id="hiddenJollofQty" type="hidden" value="1" name="quantity" required>
+                            <input id="hiddenPrice" value="2500" type="hidden" name="price">
+                            <button id="foodBtn" class="btn-primary" type="submit">Add
+                                to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cardCol" class="col-lg-6 col-md-6 col-sm-4">
+                <div class="card">
+                    <img id="foodImg" src="card-img2.1.jfif" alt="">
+                    <div class="card-body">
+                        <h5 id="food">Beans</h5>
+                        <h6>Price: 1000 per Plate</h6>
+                    </div>
+                    <div class="card-footer">
+                        <form action="/" method="post">
+                            <input id="hiddenImg" value="card-img2.1.jfif" type="hidden" name="foodImg">
+                            <input id="hiddenTitle" value="Beans" type="hidden" name="food">
+                            <input id="hiddenBeansQty" type="hidden" value="1" name="quantity">
+                            <input id="hiddenPrice" value="1000" type="hidden" name="price">
+                            <button id="foodBtn" class="btn-primary" type="submit">Add
+                                to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cardCol" class="col-lg-6 col-md-6 col-sm-4">
+                <div class="card">
+                    <img id="foodImg" src="card-img3.jfif" alt="">
+                    <div class="card-body">
+                        <h5 id="food">Fufu & Egusi</h5>
+                        <h6>Price: 1800</h6>
+                        </select>
+                    </div>
+                    <div class="card-footer">
+                        <form action="/" method="post">
+                            <input id="hiddenImg" value="card-img3.jfif" type="hidden" name="foodImg">
+                            <input id="hiddenTitle" value="Fufu & Egusi" type="hidden" name="food">
+                            <input id="hiddenFufuQty" type="hidden" value="1" name="quantity">
+                            <input id="hiddenPrice" value="1800" type="hidden" name="price">
+                            <button id="foodBtn"  class="btn-primary" type="submit">Add
+                                to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cardCol" class="col-lg-6 col-md-6 col-sm-4">
+                <div class="card">
+                    <img id="foodImg" src="card-img4.jfif" alt="">
+                    <div class="card-body">
+                        <h5 id="food">Fried Rice</h5>
+                        <h6>Price: 3500</h6>             
+                    </div>
+                    <div class="card-footer">
+                        <form action="/" method="post">
+                            <input id="hiddenImg" value="card-img4.jfif" type="hidden" name="foodImg">
+                            <input id="hiddenTitle" value="Fried Rice" type="hidden" name="food">
+                            <input id="hiddenFriedQty" type="hidden" value="1" name="quantity">
+                            <input id="hiddenPrice" value="3500" type="hidden" name="price">
+                            <button id="foodBtn" class="btn-primary" type="submit">Add
+                                to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <!-- <a href="/foods">
+        <h3>See more foods</h3>
+    </a> -->
+
+
+
+
+
+
+    <div id="footer-div" style="position: relative; bottom: 0; width: 100%;">
+        <footer><i class="fa-regular fa-copyright"></i> Uthman Lasisi</footer>
+    </div>
+
+
+    <%- include("partials/footer") -%>

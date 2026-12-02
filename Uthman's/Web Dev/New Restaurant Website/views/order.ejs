@@ -1,0 +1,25 @@
+<%- include("partials/header") -%>
+
+
+
+
+
+<div id="orderDiv">
+
+<form action="/order" method="post">
+   <input name="userName" class="orderInput" type="text" placeholder="eg. John Doe" required>
+   <input name="userAddress" class="orderInput" type="text" placeholder="eg. 7, Dustin Street, Ikeja, Lagos" required>
+   <input name="userNo" class="orderInput" type="text" placeholder="eg. +234 8833337777" required>
+   <button class="placeOrderBtn" type="submit">Place Order</button>
+
+
+</form>
+
+
+</div>
+
+
+
+
+
+<%- include("partials/footer") -%>
