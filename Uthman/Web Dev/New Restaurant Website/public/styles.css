@@ -140,7 +140,7 @@ footer {
 
 @media (max-width: 1080px) {
 
-    .navbar {
+    /* .navbar {
         min-height: 130px;
     }
 
@@ -155,7 +155,7 @@ footer {
 
     .nav-link {
         font-size: 2.6rem;
-    }
+    } */
 
     #firstDivImg {
         height: 45%;
@@ -164,7 +164,7 @@ footer {
     }
 
     #theCon {
-        margin-left: 12%;
+      padding-left: 20%; 
     }
 
     .cart-img {
@@ -184,7 +184,6 @@ footer {
 
     .orderInput {
         width: 100%;
-        font-size: 2rem;
         height: 5%;
         margin: 15px;
         padding: 10px;
@@ -197,12 +196,8 @@ footer {
         border: solid white;
         border-radius: 10px;
         padding: 4px 6px;
-        font-size: 1.5rem;
     }
 
-    #removeBtn {
-        font-size: 1.8rem;
-    }
 
     #footer-div {
         position: fixed;

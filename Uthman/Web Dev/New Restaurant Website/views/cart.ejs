@@ -19,7 +19,7 @@
     <% }) %>
 
     <% if (userOrders.length == 0){ %>
-         <h2 style="padding: 30% 10%;">Nothing to display here <i class="fa-regular fa-face-sad-tear"></i></h2>
+         <h2 style="padding: 15% 10%;">Nothing to display here <i class="fa-regular fa-face-sad-tear"></i></h2>
     <% } else { %>
           <p id="checkoutP">Check Out: <%= totalCheckout %></p>
           <a href='/order'><button id='orderBtn'>Order</button></a>
@@ -58,24 +58,22 @@
 
         @media (max-width: 1080px) {
           h1{
-            font-size: 4.3rem;
             margin: 5%;
           }
 
+          h2{
+            padding: 30% 10%;
+          }
+
           #priceP{
-            font-size: 2.6rem;
             font-weight: 400;
           }
 
           #orderBtn {
            padding: 12px;
-           width: 35%;
-           font-size: 3rem;
+           width: 30%;
+           font-size: 2rem;
            border-radius: 15px;
          }
-
-         #checkoutP{
-          font-size: 3rem;
-        }
         }
       </style>
